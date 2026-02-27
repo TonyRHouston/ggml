@@ -16,7 +16,7 @@ jobs:
         libraries:
         - shared
         - static
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       uses: actions/checkout@v4
@@ -62,7 +62,7 @@ jobs:
 
         '
   ggml-ci-x64-cpu-low-perf:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -86,7 +86,7 @@ jobs:
 
         '
   ggml-ci-arm64-cpu-low-perf:
-    runs-on: ubuntu-22.04-arm
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -110,7 +110,7 @@ jobs:
 
         '
   ggml-ci-x64-cpu-high-perf:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -133,7 +133,7 @@ jobs:
 
         '
   ggml-ci-arm64-cpu-high-perf:
-    runs-on: ubuntu-22.04-arm
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -157,7 +157,7 @@ jobs:
 
         '
   ggml-ci-arm64-cpu-high-perf-sve:
-    runs-on: ubuntu-22.04-arm
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -181,11 +181,7 @@ jobs:
 
         '
   ggml-ci-x64-nvidia-cuda:
-    runs-on:
-    - self-hosted
-    - Linux
-    - X64
-    - NVIDIA
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -198,11 +194,7 @@ jobs:
 
         '
   ggml-ci-x64-nvidia-vulkan-cm:
-    runs-on:
-    - self-hosted
-    - Linux
-    - X64
-    - NVIDIA
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -216,12 +208,7 @@ jobs:
 
         '
   ggml-ci-x64-nvidia-vulkan-cm2:
-    runs-on:
-    - self-hosted
-    - Linux
-    - X64
-    - NVIDIA
-    - COOPMAT2
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -234,12 +221,7 @@ jobs:
 
         '
   ggml-ci-x64-cpu-amx:
-    runs-on:
-    - self-hosted
-    - Linux
-    - X64
-    - CPU
-    - AMX
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -250,10 +232,7 @@ jobs:
 
         '
   ggml-ci-mac-metal:
-    runs-on:
-    - self-hosted
-    - macOS
-    - ARM64
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
@@ -264,10 +243,7 @@ jobs:
 
         '
   ggml-ci-mac-vulkan:
-    runs-on:
-    - self-hosted
-    - macOS
-    - ARM64
+    runs-on: ubuntu-latest
     steps:
     - name: Clone
       id: checkout
